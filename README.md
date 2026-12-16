@@ -258,7 +258,7 @@ off, until the answer is definitive.
 Pass `--simulator.failure-rate=0.5` to lose the first answer of half the bookings.
 ```bash
 ./mvnw -pl ride-simulator -am package -DskipTests
-java -jar ride-simulator/target/ride-simulator-0.1.0.jar
+java -jar ride-simulator/target/ride-simulator-0.2.0.jar
 # Booking 7d2c... for second.user@example.com attempt 1 got no answer, retrying under the same key
 # Booking 7d2c... for second.user@example.com answered 201 after 2 attempt(s): {"id":12,...}
 ```

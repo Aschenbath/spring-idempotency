@@ -29,7 +29,7 @@ public class IdempotencyRecordReaper {
 
     public IdempotencyRecordReaper(IdempotencyRecordRepository repository, ReaperProperties properties) {
         this.repository = Objects.requireNonNull(repository, "repository cannot be null");
-        this.properties = Objects.requireNonNull(properties, "repository cannot be null");
+        this.properties = Objects.requireNonNull(properties, "properties cannot be null");
     }
 
     /**

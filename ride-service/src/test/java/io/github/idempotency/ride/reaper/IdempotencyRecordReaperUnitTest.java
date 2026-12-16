@@ -129,4 +129,13 @@ class IdempotencyRecordReaperUnitTest {
                 .isInstanceOf(NullPointerException.class)
                 .hasMessage("repository cannot be null");
     }
+
+    @Test
+    @DisplayName("UT constructor when properties is null should throw NullPointerException")
+    void constructor_whenPropertiesIsNull_shouldThrowNullPointerException() {
+        // when / then
+        assertThatThrownBy(() -> new IdempotencyRecordReaper(repository, null))
+                .isInstanceOf(NullPointerException.class)
+                .hasMessage("properties cannot be null");
+    }
 }
